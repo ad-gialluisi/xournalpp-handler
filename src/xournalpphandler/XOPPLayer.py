@@ -139,16 +139,117 @@ class XOPPLayer(object):
 
 
     """
-    Other elements
+    Texts
     """
     def addText(self, text, depth=None):
         self.__addElement(text, XOPPLayer.ELM_TEXT, depth)
 
+    def addTexts(self, texts, depth=None):
+        self.__addElements(texts, XOPPLayer.ELM_TEXT, depth)
+
+    def getText(self, idx):
+        return self.__getElementByIdx(XOPPLayer.ELM_TEXT, idx)
+
+    def getTextByDepth(self, depth):
+        return self.__getElementByDepth(XOPPLayer.ELM_TEXT, depth)
+
+    def getTextIdx(self, text):
+        return self.__getElementIdx(XOPPLayer.ELM_TEXT, text)
+
+    def getTextDepth(self, text):
+        return self.__getElementDepth(XOPPLayer.ELM_TEXT, text)
+
+    def getTexts(self):
+        return self.__getElements(XOPPLayer.ELM_TEXT)
+
+    def setText(self, idx, text):
+        self.__setElement(XOPPLayer.ELM_TEXT, text, idx)
+
+    def removeText(self, idx):
+        self.__removeElement(XOPPLayer.ELM_TEXT, idx)
+
+    def removeTexts(self, indexes):
+        self.__removeElements(XOPPLayer.ELM_TEXT, indexes)
+
+    def numOfTexts(self):
+        return self.__numberOfElements(XOPPLayer.ELM_TEXT)
+
+
+
+    """
+    TexImages
+    """
     def addTexImage(self, texImage, depth=None):
         self.__addElement(texImage, XOPPLayer.ELM_TEXIMAGE, depth)
 
+    def addTexImages(self, texImages, depth=None):
+        self.__addElements(texImages, XOPPLayer.ELM_TEXIMAGE, depth)
+
+    def getTexImage(self, idx):
+        return self.__getElementByIdx(XOPPLayer.ELM_TEXIMAGE, idx)
+
+    def getTexImageByDepth(self, depth):
+        return self.__getElementByDepth(XOPPLayer.ELM_TEXIMAGE, depth)
+
+    def getTexImageIdx(self, texImage):
+        return self.__getElementIdx(XOPPLayer.ELM_TEXIMAGE, texImage)
+
+    def getTexImageDepth(self, texImage):
+        return self.__getElementDepth(XOPPLayer.ELM_TEXIMAGE, texImage)
+
+    def getTexImages(self):
+        return self.__getElements(XOPPLayer.ELM_TEXIMAGE)
+
+    def setTexImage(self, idx, texImage):
+        self.__setElement(XOPPLayer.ELM_TEXIMAGE, texImage, idx)
+
+    def removeTexImage(self, idx):
+        self.__removeElement(XOPPLayer.ELM_TEXIMAGE, idx)
+
+    def removeTexImages(self, indexes):
+        self.__removeElements(XOPPLayer.ELM_TEXIMAGE, indexes)
+
+    def numOfTexImages(self):
+        return self.__numberOfElements(XOPPLayer.ELM_TEXIMAGE)
+
+
+
+    """
+    Images
+    """
     def addImage(self, image, depth=None):
         self.__addElement(image, XOPPLayer.ELM_IMAGE, depth)
+
+    def addImages(self, images, depth=None):
+        self.__addElements(images, XOPPLayer.ELM_IMAGE, depth)
+
+    def getImage(self, idx):
+        return self.__getElementByIdx(XOPPLayer.ELM_IMAGE, idx)
+
+    def getImageByDepth(self, depth):
+        return self.__getElementByDepth(XOPPLayer.ELM_IMAGE, depth)
+
+    def getImageIdx(self, image):
+        return self.__getElementIdx(XOPPLayer.ELM_IMAGE, image)
+
+    def getImageDepth(self, image):
+        return self.__getElementDepth(XOPPLayer.ELM_IMAGE, image)
+
+    def getImages(self):
+        return self.__getElements(XOPPLayer.ELM_IMAGE)
+
+    def setImage(self, idx, image):
+        self.__setElement(XOPPLayer.ELM_IMAGE, image, idx)
+
+    def removeImage(self, idx):
+        self.__removeElement(XOPPLayer.ELM_IMAGE, idx)
+
+    def removeImages(self, indexes):
+        self.__removeElements(XOPPLayer.ELM_IMAGE, indexes)
+
+    def numOfImages(self):
+        return self.__numberOfElements(XOPPLayer.ELM_IMAGE)
+
 
 
 
